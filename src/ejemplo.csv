@@ -1,0 +1,47 @@
+equipo,inicio,fin,causa
+Radar Norte,2026-10-05T12:00,2026-10-05T12:30,Corte de energia
+Radar Norte,2026-10-12T18:00,2026-10-13T02:00,Falla de enlace
+Camara Acceso,2026-10-14T02:15,2026-10-14T02:45,Software
+Camara Acceso,2026-10-02T18:00,2026-10-02T19:00,Corte de energia
+Camara Acceso,2026-10-19T18:45,2026-10-19T19:15,Falla de enlace
+Servidor Video,2026-10-05T09:45,2026-10-05T10:45,Corte de energia
+Servidor Video,2026-10-19T09:15,2026-10-19T09:45,Falla de enlace
+Servidor Video,2026-10-12T03:00,2026-10-12T11:00,Corte de energia
+Servidor Video,2026-10-20T06:45,2026-10-20T20:45,Software
+Radar Norte,2026-11-15T18:45,2026-11-15T20:45,Mantencion
+Radar Norte,2026-11-08T05:15,2026-11-08T05:45,Mantencion
+Radar Sur,2026-11-16T10:45,2026-11-16T12:45,Corte de energia
+Radar Sur,2026-11-04T16:45,2026-11-04T17:45,Mantencion
+Radar Sur,2026-11-05T15:45,2026-11-05T16:15,Corte de energia
+Radar Sur,2026-11-25T17:30,2026-11-25T19:30,Mantencion
+Radar Este,2026-11-16T18:45,2026-11-16T19:15,Corte de energia
+Radar Este,2026-11-09T15:00,2026-11-09T15:30,Mantencion
+Radar Este,2026-11-21T18:45,2026-11-21T20:45,Software
+Radar Este,2026-11-22T11:00,2026-11-22T15:00,Mantencion
+Camara Acceso,2026-11-20T03:45,2026-11-20T04:15,Falla de enlace
+Enlace Repetidor,2026-11-05T23:15,2026-11-06T03:15,Software
+Enlace Repetidor,2026-11-16T02:15,2026-11-16T06:15,Software
+Servidor Video,2026-11-09T04:45,2026-11-09T12:45,Mantencion
+Servidor Video,2026-11-23T13:30,2026-11-24T03:30,Software
+Servidor Video,2026-11-08T04:00,2026-11-08T05:00,Falla de enlace
+Servidor Video,2026-11-08T21:15,2026-11-08T21:45,Software
+Radar Norte,2026-12-06T08:30,2026-12-06T09:00,Falla de enlace
+Radar Norte,2026-12-14T17:30,2026-12-15T01:30,Mantencion
+Radar Norte,2026-12-05T22:00,2026-12-06T02:00,Software
+Radar Norte,2026-12-13T12:45,2026-12-13T13:15,Software
+Radar Sur,2026-12-02T06:00,2026-12-02T07:00,Software
+Radar Sur,2026-12-06T03:30,2026-12-06T11:30,Corte de energia
+Radar Sur,2026-12-04T00:15,2026-12-04T08:15,Corte de energia
+Radar Este,2026-12-20T00:00,2026-12-20T01:00,Software
+Radar Este,2026-12-05T20:30,2026-12-05T22:30,Mantencion
+Camara Acceso,2026-12-04T03:45,2026-12-04T07:45,Software
+Camara Acceso,2026-12-16T09:00,2026-12-16T10:00,Corte de energia
+Camara Acceso,2026-12-24T10:30,2026-12-24T14:30,Falla de enlace
+Enlace Repetidor,2026-12-01T06:30,2026-12-01T07:30,Corte de energia
+Enlace Repetidor,2026-12-25T16:30,2026-12-26T06:30,Corte de energia
+Enlace Repetidor,2026-12-23T08:30,2026-12-23T09:30,Mantencion
+Enlace Repetidor,2026-12-25T07:30,2026-12-25T21:30,Falla de enlace
+Servidor Video,2026-12-26T06:15,2026-12-26T10:15,Falla de enlace
+Servidor Video,2026-12-07T16:45,2026-12-07T18:45,Corte de energia
+Servidor Video,2026-12-01T08:45,2026-12-01T10:45,Falla de enlace
+Servidor Video,2026-12-23T19:30,2026-12-23T23:30,Mantencion

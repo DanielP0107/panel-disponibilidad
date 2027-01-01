@@ -1,0 +1,15 @@
+:root { font-family: system-ui, sans-serif; color: #17222d; background: #f4f6f8 }
+main { max-width: 860px; margin: auto; padding: 24px 16px }
+.controles, .tarjetas { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; align-items: end }
+label { display: grid; gap: 4px; font-size: .85rem }
+input[type=number] { width: 90px }
+button { padding: 8px 14px; border: 0; border-radius: 6px; background: #0b6e69; color: #fff; cursor: pointer }
+button:disabled { opacity: .4 }
+.tarjetas div { flex: 1; min-width: 160px; background: #fff; border-radius: 8px; padding: 14px }
+.tarjetas b { display: block; font-size: 1.8rem }
+table { width: 100%; border-collapse: collapse; background: #fff }
+th, td { padding: 8px; text-align: left; border-bottom: 1px solid #e3e8ec }
+.barra { width: 40% }
+.barra span { display: block; height: 10px; border-radius: 5px; background: #0b6e69 }
+.bajo .barra span { background: #c2410c }
+.errores { color: #b91c1c }
