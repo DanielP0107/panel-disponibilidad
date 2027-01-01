@@ -2,6 +2,8 @@
 
 Aplicación web que calcula la disponibilidad mensual de equipos a partir de un registro de fallas en CSV, marca los que están bajo la meta y exporta el resultado a Excel. Todo se procesa en el navegador. Los datos de ejemplo son inventados.
 
+**[Ver demo en línea](https://danielp0107.github.io/panel-disponibilidad/)**
+
 ![Captura del panel](public/captura.png)
 
 ## Uso
